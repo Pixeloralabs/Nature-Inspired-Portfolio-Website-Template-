@@ -903,3 +903,6 @@ window.Portfolio = {
     blogData,
     testimonialsData
 };
+document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+});
